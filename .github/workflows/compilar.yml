@@ -1,0 +1,40 @@
+# Compila os sketches e roda o teste do protocolo a cada envio ao GitHub.
+# Se algo quebrar, o GitHub mostra um X vermelho no commit.
+name: Compilar e testar
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testar-protocolo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Teste do protocolo no PC
+        run: make testar
+
+  compilar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Instalar o arduino-cli
+        uses: arduino/setup-arduino-cli@v2
+
+      - name: Guardar cores e bibliotecas entre execucoes
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.arduino15
+            ~/Arduino/libraries
+          key: arduino-${{ hashFiles('Makefile') }}
+
+      - name: Instalar cores e bibliotecas (versoes fixas)
+        run: make preparar
+
+      - name: Compilar monitor (ESP32) e controlador (Uno)
+        run: make tudo
+
+      - name: Compilar as ferramentas de diagnostico
+        run: make ferramentas

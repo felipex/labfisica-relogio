@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="640" viewBox="0 0 1140 640">
+<rect x="0" y="0" width="1140" height="640" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="560" y="34" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1d3557" text-anchor="middle" font-weight="bold">labfisica-relogio  -  esquemático de ligação</text>
+<rect x="40" y="80" width="230" height="360" rx="8" fill="#1b6ca8" stroke="#0d3b5c" stroke-width="2"/>
+<text x="155" y="110" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#fff" text-anchor="middle" font-weight="bold">Arduino Uno</text>
+<text x="155" y="128" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#cfe8ff" text-anchor="middle" font-weight="normal">(controlador)</text>
+<rect x="265" y="135" width="10" height="10" rx="1" fill="#e9c46a" stroke="#7a5c00" stroke-width="1"/>
+<text x="258" y="144" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#fff" text-anchor="end" font-weight="bold">5V</text>
+<rect x="265" y="195" width="10" height="10" rx="1" fill="#e9c46a" stroke="#7a5c00" stroke-width="1"/>
+<text x="258" y="204" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#fff" text-anchor="end" font-weight="bold">D2</text>
+<rect x="265" y="255" width="10" height="10" rx="1" fill="#e9c46a" stroke="#7a5c00" stroke-width="1"/>
+<text x="258" y="264" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#fff" text-anchor="end" font-weight="bold">GND</text>
+<rect x="265" y="325" width="10" height="10" rx="1" fill="#e9c46a" stroke="#7a5c00" stroke-width="1"/>
+<text x="258" y="334" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#fff" text-anchor="end" font-weight="bold">D1 (TX)</text>
+<rect x="265" y="395" width="10" height="10" rx="1" fill="#e9c46a" stroke="#7a5c00" stroke-width="1"/>
+<text x="258" y="404" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#fff" text-anchor="end" font-weight="bold">GND</text>
+<text x="60" y="425" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#cfe8ff" text-anchor="start" font-weight="normal">USB: alimentação e gravação</text>
+<rect x="420" y="110" width="150" height="180" rx="8" fill="#4a90d9" stroke="#1f4e79" stroke-width="2"/>
+<text x="528" y="182" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#fff" text-anchor="middle" font-weight="bold">DHT11</text>
+<text x="528" y="198" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#e3f0ff" text-anchor="middle" font-weight="normal">(4 pinos)</text>
+<polyline points="400,140 420,140" fill="none" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
+<text x="426" y="144" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#fff" text-anchor="start" font-weight="bold">1 VCC</text>
+<polyline points="400,200 420,200" fill="none" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
+<text x="426" y="204" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#fff" text-anchor="start" font-weight="bold">2 DATA</text>
+<polyline points="400,230 420,230" fill="none" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
+<text x="426" y="234" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#fff" text-anchor="start" font-weight="bold">3 NC</text>
+<polyline points="400,260 420,260" fill="none" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
+<text x="426" y="264" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#fff" text-anchor="start" font-weight="bold">4 GND</text>
+<text x="528" y="268" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#e3f0ff" text-anchor="middle" font-weight="normal">visto de frente</text>
+<text x="528" y="282" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#e3f0ff" text-anchor="middle" font-weight="normal">(grade p/ você)</text>
+<polyline points="275,140 400,140" fill="none" stroke="#d62828" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="275,200 400,200" fill="none" stroke="#2a9d8f" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="275,260 400,260" fill="none" stroke="#222222" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="345,140 345,144" fill="none" stroke="#d62828" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="345,196 345,200" fill="none" stroke="#d62828" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="336" y="144" width="18" height="52" rx="2" fill="#fff8e1" stroke="#555" stroke-width="1.5"/>
+<text x="361" y="174" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333" text-anchor="start" font-weight="bold">10 kΩ</text>
+<circle cx="345" cy="140" r="4.5" fill="#d62828"/>
+<circle cx="345" cy="200" r="4.5" fill="#2a9d8f"/>
+<text x="300" y="132" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#d62828" text-anchor="middle" font-weight="bold">5 V</text>
+<rect x="770" y="80" width="300" height="450" rx="8" fill="#2b3a55" stroke="#141c2b" stroke-width="2"/>
+<text x="920" y="110" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#fff" text-anchor="middle" font-weight="bold">ESP32 TTGO VGA32</text>
+<text x="920" y="128" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c8d6f0" text-anchor="middle" font-weight="normal">(monitor)</text>
+<rect x="765" y="155" width="10" height="10" rx="1" fill="#e9c46a" stroke="#7a5c00" stroke-width="1"/>
+<text x="782" y="164" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#fff" text-anchor="start" font-weight="bold">GPIO14</text>
+<rect x="765" y="195" width="10" height="10" rx="1" fill="#e9c46a" stroke="#7a5c00" stroke-width="1"/>
+<text x="782" y="204" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#fff" text-anchor="start" font-weight="bold">GND</text>
+<rect x="765" y="325" width="10" height="10" rx="1" fill="#e9c46a" stroke="#7a5c00" stroke-width="1"/>
+<text x="782" y="334" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#fff" text-anchor="start" font-weight="bold">GPIO34 (RX)</text>
+<rect x="765" y="465" width="10" height="10" rx="1" fill="#e9c46a" stroke="#7a5c00" stroke-width="1"/>
+<text x="782" y="474" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#fff" text-anchor="start" font-weight="bold">GND</text>
+<rect x="880" y="150" width="175" height="120" rx="6" fill="#3b4f72" stroke="none" stroke-width="2"/>
+<text x="890" y="172" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#ffd166" text-anchor="start" font-weight="bold">VGA (FabGL):</text>
+<text x="890" y="192" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#fff" text-anchor="start" font-weight="normal">22 21 19 18</text>
+<text x="890" y="210" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#fff" text-anchor="start" font-weight="normal">5 4 23 15</text>
+<text x="890" y="236" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#ffd166" text-anchor="start" font-weight="bold">Livres:</text>
+<text x="890" y="256" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#fff" text-anchor="start" font-weight="normal">2 12 13 36</text>
+<text x="890" y="300" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c8d6f0" text-anchor="start" font-weight="normal">UART2: 9600 8N1</text>
+<text x="890" y="318" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c8d6f0" text-anchor="start" font-weight="normal">só recepção</text>
+<text x="890" y="372" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#ffd166" text-anchor="start" font-weight="bold">Botão CONFIG:</text>
+<text x="890" y="390" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#fff" text-anchor="start" font-weight="normal">pull-up interno</text>
+<text x="890" y="408" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#fff" text-anchor="start" font-weight="normal">segurar 1 s</text>
+<text x="920" y="515" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#c8d6f0" text-anchor="middle" font-weight="normal">USB: alimentação e gravação</text>
+<rect x="1070" y="280" width="34" height="70" rx="4" fill="#6c757d" stroke="#343a40" stroke-width="2"/>
+<text x="1087" y="300" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#fff" text-anchor="middle" font-weight="bold">VGA</text>
+<circle cx="1080" cy="312" r="2.5" fill="#ddd"/>
+<circle cx="1093" cy="312" r="2.5" fill="#ddd"/>
+<circle cx="1080" cy="324" r="2.5" fill="#ddd"/>
+<circle cx="1093" cy="324" r="2.5" fill="#ddd"/>
+<circle cx="1080" cy="336" r="2.5" fill="#ddd"/>
+<circle cx="1093" cy="336" r="2.5" fill="#ddd"/>
+<text x="1087" y="372" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#343a40" text-anchor="middle" font-weight="normal">monitor</text>
+<polyline points="765,160 700,160 700,168" fill="none" stroke="#3a6ea5" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="700,192 700,200 765,200" fill="none" stroke="#3a6ea5" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="700" cy="168" r="3" fill="none" stroke="#3a6ea5" stroke-width="2"/>
+<circle cx="700" cy="192" r="3" fill="none" stroke="#3a6ea5" stroke-width="2"/>
+<polyline points="688,164 688,196" fill="none" stroke="#3a6ea5" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="688,180 676,180" fill="none" stroke="#3a6ea5" stroke-width="2" stroke-linejoin="round"/>
+<text x="670" y="184" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#3a6ea5" text-anchor="end" font-weight="bold">CONFIG</text>
+<polyline points="275,330 430,330" fill="none" stroke="#f77f00" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="430,330 467,330" fill="none" stroke="#f77f00" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="523,330 560,330" fill="none" stroke="#f77f00" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="467" y="321" width="56" height="18" rx="2" fill="#fff8e1" stroke="#555" stroke-width="1.5"/>
+<text x="495" y="356" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">R1 = 1 kΩ</text>
+<polyline points="560,330 765,330" fill="none" stroke="#f77f00" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="620" cy="330" r="4.5" fill="#f77f00"/>
+<text x="628" y="320" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#f77f00" text-anchor="start" font-weight="bold">≈ 3,3 V</text>
+<polyline points="620,330 620,374" fill="none" stroke="#222222" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="620,426 620,470" fill="none" stroke="#222222" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="611" y="374" width="18" height="52" rx="2" fill="#fff8e1" stroke="#555" stroke-width="1.5"/>
+<text x="636" y="404" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333" text-anchor="start" font-weight="bold">R2 = 2 kΩ</text>
+<polyline points="275,400 310,400 310,470 765,470" fill="none" stroke="#222222" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="620" cy="470" r="4.5" fill="#222222"/>
+<text x="470" y="492" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle" font-weight="bold">GND comum (obrigatório)</text>
+<text x="450" y="398" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666" text-anchor="middle" font-weight="normal">divisor: só para controlador de 5 V</text>
+<text x="450" y="414" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666" text-anchor="middle" font-weight="normal">(placa de 3,3 V: TX direto no GPIO34)</text>
+<rect x="40" y="550" width="1030" height="60" rx="6" fill="#f4f6f8" stroke="#d0d7de" stroke-width="1"/>
+<polyline points="60,575 90,575" fill="none" stroke="#d62828" stroke-width="4" stroke-linejoin="round"/>
+<text x="98" y="579" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333" text-anchor="start" font-weight="normal">5 V</text>
+<polyline points="141,575 171,575" fill="none" stroke="#222222" stroke-width="4" stroke-linejoin="round"/>
+<text x="179" y="579" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333" text-anchor="start" font-weight="normal">GND</text>
+<polyline points="222,575 252,575" fill="none" stroke="#2a9d8f" stroke-width="4" stroke-linejoin="round"/>
+<text x="260" y="579" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333" text-anchor="start" font-weight="normal">dados do DHT11</text>
+<polyline points="380,575 410,575" fill="none" stroke="#f77f00" stroke-width="4" stroke-linejoin="round"/>
+<text x="418" y="579" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333" text-anchor="start" font-weight="normal">serial: TX do Uno → RX do ESP32</text>
+<polyline points="657,575 687,575" fill="none" stroke="#3a6ea5" stroke-width="4" stroke-linejoin="round"/>
+<text x="695" y="579" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333" text-anchor="start" font-weight="normal">botão CONFIG</text>
+<text x="60" y="599" font-family="Courier New, monospace" font-size="11" fill="#555" text-anchor="start" font-weight="normal">Protocolo LAB v1 a 9600 baud: $LAB,1,Bancada1,42,t1:Cel:23.5,u1:%RH:61*46</text>
+</svg>

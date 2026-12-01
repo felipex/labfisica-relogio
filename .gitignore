@@ -1,0 +1,17 @@
+# Compilacao
+build/
+*.bin
+*.elf
+*.hex
+*.map
+
+# Testes no PC
+testes/teste_protocolo
+
+# Credenciais: NUNCA versionar
+credenciais.h
+
+# Sistema / editores
+.DS_Store
+*.swp
+.vscode/
